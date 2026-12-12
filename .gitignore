@@ -1,0 +1,26 @@
+# Go
+album-downloader
+album-downloader.exe
+*.exe
+*.test
+*.out
+
+# Downloaded and test files
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.part
+downloads/
+out/
+output/
+test-output/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
